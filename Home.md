@@ -3,7 +3,7 @@ El trabajo práctico se centra en el desarrollo de un sistema de gestión turís
 ## Diagrama de clases
 ![imagen](https://github.com/maxamo203/TpRecomendaciones/assets/89648679/5e63d808-08f2-4270-81e1-c8c5d5edc13d)
 ## Video explicativo
-
+https://drive.google.com/file/d/1QUxBRMINSRNCzEQBJLFx41JmmSTZa-7s/view?usp=sharing
 ## Integrantes del grupo
 * Vallejos, Franco Nicolas
 * Polito, Thiago Martin
